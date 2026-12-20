@@ -1,0 +1,342 @@
+{
+  "sampling": "Natural Earth major-road points every 5 km (coarse: major roads only, not the full NH/SH network)",
+  "tiers_provisional": true,
+  "hospitals_used": 710,
+  "tier_counts": {
+    "1": 8,
+    "2": 14,
+    "3": 43,
+    "4": 645
+  },
+  "total": {
+    "n_points": 352,
+    "zone_share": {
+      "ok": 0.034,
+      "bypass": 0.193,
+      "stabilise": 0.582,
+      "gap": 0.19
+    },
+    "median_extra_minutes_bypass": 6.7,
+    "within_30min_of_T1T2": 0.227,
+    "within_60min_of_T1T2": 0.503,
+    "within_60min_of_T1_to_T3": 0.81,
+    "nearest_hospital_not_T1T2": 0.96
+  },
+  "per_district": {
+    "Chennai": {
+      "n_points": 5,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 1.0,
+        "stabilise": 0.0,
+        "gap": 0.0
+      },
+      "median_extra_minutes_bypass": 7.8,
+      "within_30min_of_T1T2": 1.0,
+      "within_60min_of_T1T2": 1.0,
+      "within_60min_of_T1_to_T3": 1.0,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Coimbatore": {
+      "n_points": 15,
+      "zone_share": {
+        "ok": 0.067,
+        "bypass": 0.4,
+        "stabilise": 0.533,
+        "gap": 0.0
+      },
+      "median_extra_minutes_bypass": 17.4,
+      "within_30min_of_T1T2": 0.467,
+      "within_60min_of_T1T2": 1.0,
+      "within_60min_of_T1_to_T3": 1.0,
+      "nearest_hospital_not_T1T2": 0.933
+    },
+    "Cuddalore": {
+      "n_points": 5,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.0,
+        "stabilise": 0.4,
+        "gap": 0.6
+      },
+      "median_extra_minutes_bypass": null,
+      "within_30min_of_T1T2": 0.0,
+      "within_60min_of_T1T2": 0.0,
+      "within_60min_of_T1_to_T3": 0.4,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Dharmapuri": {
+      "n_points": 30,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.0,
+        "stabilise": 0.4,
+        "gap": 0.6
+      },
+      "median_extra_minutes_bypass": null,
+      "within_30min_of_T1T2": 0.0,
+      "within_60min_of_T1T2": 0.0,
+      "within_60min_of_T1_to_T3": 0.4,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Dindigul": {
+      "n_points": 16,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.438,
+        "stabilise": 0.562,
+        "gap": 0.0
+      },
+      "median_extra_minutes_bypass": 3.3,
+      "within_30min_of_T1T2": 0.438,
+      "within_60min_of_T1T2": 1.0,
+      "within_60min_of_T1_to_T3": 1.0,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Erode": {
+      "n_points": 9,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.556,
+        "stabilise": 0.444,
+        "gap": 0.0
+      },
+      "median_extra_minutes_bypass": 8.4,
+      "within_30min_of_T1T2": 0.556,
+      "within_60min_of_T1T2": 1.0,
+      "within_60min_of_T1_to_T3": 1.0,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Kancheepuram": {
+      "n_points": 31,
+      "zone_share": {
+        "ok": 0.065,
+        "bypass": 0.161,
+        "stabilise": 0.645,
+        "gap": 0.129
+      },
+      "median_extra_minutes_bypass": 6.7,
+      "within_30min_of_T1T2": 0.226,
+      "within_60min_of_T1T2": 0.452,
+      "within_60min_of_T1_to_T3": 0.871,
+      "nearest_hospital_not_T1T2": 0.935
+    },
+    "Kanniyakumari": {
+      "n_points": 10,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.5,
+        "stabilise": 0.4,
+        "gap": 0.1
+      },
+      "median_extra_minutes_bypass": 6.6,
+      "within_30min_of_T1T2": 0.5,
+      "within_60min_of_T1T2": 0.9,
+      "within_60min_of_T1_to_T3": 0.9,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Karur": {
+      "n_points": 13,
+      "zone_share": {
+        "ok": 0.154,
+        "bypass": 0.308,
+        "stabilise": 0.231,
+        "gap": 0.308
+      },
+      "median_extra_minutes_bypass": 3.2,
+      "within_30min_of_T1T2": 0.462,
+      "within_60min_of_T1T2": 0.692,
+      "within_60min_of_T1_to_T3": 0.692,
+      "nearest_hospital_not_T1T2": 0.846
+    },
+    "Madurai": {
+      "n_points": 17,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.529,
+        "stabilise": 0.471,
+        "gap": 0.0
+      },
+      "median_extra_minutes_bypass": 5.7,
+      "within_30min_of_T1T2": 0.529,
+      "within_60min_of_T1T2": 1.0,
+      "within_60min_of_T1_to_T3": 1.0,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Namakkal": {
+      "n_points": 14,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.143,
+        "stabilise": 0.571,
+        "gap": 0.286
+      },
+      "median_extra_minutes_bypass": 2.3,
+      "within_30min_of_T1T2": 0.143,
+      "within_60min_of_T1T2": 0.5,
+      "within_60min_of_T1_to_T3": 0.714,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Perambalur": {
+      "n_points": 8,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.0,
+        "stabilise": 1.0,
+        "gap": 0.0
+      },
+      "median_extra_minutes_bypass": null,
+      "within_30min_of_T1T2": 0.0,
+      "within_60min_of_T1T2": 0.0,
+      "within_60min_of_T1_to_T3": 1.0,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Ramanathapuram": {
+      "n_points": 18,
+      "zone_share": {
+        "ok": 0.167,
+        "bypass": 0.167,
+        "stabilise": 0.333,
+        "gap": 0.333
+      },
+      "median_extra_minutes_bypass": 4.8,
+      "within_30min_of_T1T2": 0.333,
+      "within_60min_of_T1T2": 0.667,
+      "within_60min_of_T1_to_T3": 0.667,
+      "nearest_hospital_not_T1T2": 0.833
+    },
+    "Salem": {
+      "n_points": 20,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.0,
+        "stabilise": 1.0,
+        "gap": 0.0
+      },
+      "median_extra_minutes_bypass": null,
+      "within_30min_of_T1T2": 0.0,
+      "within_60min_of_T1T2": 0.15,
+      "within_60min_of_T1_to_T3": 1.0,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Sivaganga": {
+      "n_points": 11,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.182,
+        "stabilise": 0.545,
+        "gap": 0.273
+      },
+      "median_extra_minutes_bypass": 14.6,
+      "within_30min_of_T1T2": 0.182,
+      "within_60min_of_T1T2": 0.727,
+      "within_60min_of_T1_to_T3": 0.727,
+      "nearest_hospital_not_T1T2": 0.909
+    },
+    "Thiruvallur": {
+      "n_points": 16,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.25,
+        "stabilise": 0.25,
+        "gap": 0.5
+      },
+      "median_extra_minutes_bypass": 14.2,
+      "within_30min_of_T1T2": 0.25,
+      "within_60min_of_T1T2": 0.5,
+      "within_60min_of_T1_to_T3": 0.5,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Thoothukudi": {
+      "n_points": 8,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.0,
+        "stabilise": 1.0,
+        "gap": 0.0
+      },
+      "median_extra_minutes_bypass": null,
+      "within_30min_of_T1T2": 0.0,
+      "within_60min_of_T1T2": 0.375,
+      "within_60min_of_T1_to_T3": 1.0,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Tiruchchirappalli": {
+      "n_points": 20,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.0,
+        "stabilise": 1.0,
+        "gap": 0.0
+      },
+      "median_extra_minutes_bypass": null,
+      "within_30min_of_T1T2": 0.0,
+      "within_60min_of_T1T2": 0.05,
+      "within_60min_of_T1_to_T3": 1.0,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Tirunelveli Kattabo": {
+      "n_points": 18,
+      "zone_share": {
+        "ok": 0.056,
+        "bypass": 0.333,
+        "stabilise": 0.389,
+        "gap": 0.222
+      },
+      "median_extra_minutes_bypass": 6.6,
+      "within_30min_of_T1T2": 0.389,
+      "within_60min_of_T1T2": 0.778,
+      "within_60min_of_T1_to_T3": 0.778,
+      "nearest_hospital_not_T1T2": 0.944
+    },
+    "Vellore": {
+      "n_points": 36,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.111,
+        "stabilise": 0.778,
+        "gap": 0.111
+      },
+      "median_extra_minutes_bypass": 14.2,
+      "within_30min_of_T1T2": 0.111,
+      "within_60min_of_T1T2": 0.556,
+      "within_60min_of_T1_to_T3": 0.889,
+      "nearest_hospital_not_T1T2": 0.972
+    },
+    "Villupuram": {
+      "n_points": 22,
+      "zone_share": {
+        "ok": 0.0,
+        "bypass": 0.0,
+        "stabilise": 0.636,
+        "gap": 0.364
+      },
+      "median_extra_minutes_bypass": null,
+      "within_30min_of_T1T2": 0.0,
+      "within_60min_of_T1T2": 0.0,
+      "within_60min_of_T1_to_T3": 0.636,
+      "nearest_hospital_not_T1T2": 1.0
+    },
+    "Virudhunagar": {
+      "n_points": 10,
+      "zone_share": {
+        "ok": 0.3,
+        "bypass": 0.1,
+        "stabilise": 0.6,
+        "gap": 0.0
+      },
+      "median_extra_minutes_bypass": 5.3,
+      "within_30min_of_T1T2": 0.4,
+      "within_60min_of_T1T2": 0.7,
+      "within_60min_of_T1_to_T3": 1.0,
+      "nearest_hospital_not_T1T2": 0.7
+    }
+  },
+  "assumptions": [
+    "Points are sampled highway locations, not real crashes.",
+    "Times are straight-line km x 1.4 / 40 km/h (estimated), not road routing, no traffic.",
+    "Only hospitals in hospitals.json are counted; unlisted clinics are missing, so 'nearest hospital' gaps are conservative.",
+    "Tiers are provisional (pipeline/tier_rules.json), not a clinical grading.",
+    "District names/boundaries are the older 30-district layout (approximate)."
+  ]
+}

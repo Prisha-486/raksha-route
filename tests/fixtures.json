@@ -1,0 +1,42 @@
+{
+  "_note": "SYNTHETIC test data only. These are NOT real hospitals and must never be copied into hospitals.json. 0.1 degree of latitude is about 11.1 km, which is about 23 estimated minutes.",
+  "user": { "lat": 13.0, "lng": 80.0 },
+  "cases": [
+    { "name": "1 urban: T1 nearby, nearest overall is already T1 -> ok",
+      "hospitals": [
+        { "id": "a", "name": "Synthetic T1", "tier": 1, "lat": 13.05, "lng": 80.0 },
+        { "id": "b", "name": "Synthetic T3", "tier": 3, "lat": 13.1, "lng": 80.0 } ],
+      "expect": { "zone": "ok", "primaryId": "a", "alternateId": null } },
+    { "name": "2 rural: no T1/T2 in 30 min, T3 in 60 -> stabilise",
+      "hospitals": [
+        { "id": "a", "name": "Synthetic Clinic", "tier": 4, "lat": 13.05, "lng": 80.0 },
+        { "id": "b", "name": "Synthetic T3", "tier": 3, "lat": 13.15, "lng": 80.0 },
+        { "id": "c", "name": "Synthetic T1 far", "tier": 1, "lat": 13.3, "lng": 80.0 } ],
+      "expect": { "zone": "stabilise", "primaryId": "b", "alternateId": null } },
+    { "name": "3 nothing T1-T3 inside 60 min -> gap",
+      "hospitals": [
+        { "id": "a", "name": "Synthetic T1 far", "tier": 1, "lat": 13.3, "lng": 80.0 },
+        { "id": "b", "name": "Synthetic Clinic", "tier": 4, "lat": 13.05, "lng": 80.0 } ],
+      "expect": { "zone": "gap", "primaryId": null, "alternateId": null } },
+    { "name": "4 nearest is a clinic, T2 is ~20 min away -> bypass",
+      "hospitals": [
+        { "id": "a", "name": "Synthetic Clinic", "tier": 4, "lat": 13.02, "lng": 80.0 },
+        { "id": "b", "name": "Synthetic T2", "tier": 2, "lat": 13.09, "lng": 80.0 } ],
+      "expect": { "zone": "bypass", "primaryId": "b", "alternateId": null } },
+    { "name": "5a tie on minutes -> lower tier number wins",
+      "hospitals": [
+        { "id": "a", "name": "A Hospital", "tier": 2, "lat": 13.05, "lng": 80.0 },
+        { "id": "b", "name": "Z Hospital", "tier": 1, "lat": 13.05, "lng": 80.0 } ],
+      "expect": { "zone": "ok", "primaryId": "b", "alternateId": null } },
+    { "name": "5b tie on minutes and tier -> name order",
+      "hospitals": [
+        { "id": "a", "name": "B Hospital", "tier": 1, "lat": 13.05, "lng": 80.0 },
+        { "id": "b", "name": "A Hospital", "tier": 1, "lat": 13.05, "lng": 80.0 } ],
+      "expect": { "zone": "ok", "primaryId": "b", "alternateId": null } },
+    { "name": "7 alternate shown only when >= 5 min closer than primary",
+      "hospitals": [
+        { "id": "a", "name": "Synthetic T3 near", "tier": 3, "lat": 13.03, "lng": 80.0 },
+        { "id": "b", "name": "Synthetic T1", "tier": 1, "lat": 13.1, "lng": 80.0 } ],
+      "expect": { "zone": "bypass", "primaryId": "b", "alternateId": "a" } }
+  ]
+}

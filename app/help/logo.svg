@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Raksha Route">
+  <path d="M24 2.5 41.5 8.8v13.4c0 10.6-7 18.6-17.5 23.3C13.500 40.800 6.500 32.800 6.500 22.200V8.800z" fill="#0B5F58"/>
+  <rect x="20" y="11" width="8" height="24" rx="2.400" fill="#fff"/>
+  <rect x="12" y="19" width="24" height="8" rx="2.400" fill="#fff"/>
+  <circle cx="24" cy="23" r="3.300" fill="#0B5F58"/>
+  <circle cx="24" cy="23" r="1.300" fill="#fff"/>
+</svg>

@@ -1,0 +1,60 @@
+{
+  "_status": "PROVISIONAL - not clinically reviewed, awaiting owner approval. First matching rule wins. The last rule was added so that stabilisation hospitals can be shown; delete it to go back to TAEI-only evidence.",
+  "version": "provisional-v0",
+  "rules": [
+    {
+      "tier": 1,
+      "when": {
+        "taei_type": [
+          "MCH"
+        ],
+        "nk48_level": [
+          "Level 1"
+        ]
+      },
+      "basis": "Listed as MCH in TAEI G.O.41 AND NK-48 Level 1"
+    },
+    {
+      "tier": 2,
+      "when": {
+        "taei_type": [
+          "MCH",
+          "DHQH"
+        ],
+        "nk48_level": [
+          "Level 1",
+          "Level 2"
+        ]
+      },
+      "basis": "Listed in TAEI G.O.41 (MCH/DHQH) AND NK-48 Level 1 or 2"
+    },
+    {
+      "tier": 3,
+      "when": {
+        "taei_type": [
+          "MCH",
+          "DHQH",
+          "Taluk"
+        ]
+      },
+      "basis": "Listed in TAEI G.O.41 (any type)"
+    },
+    {
+      "tier": 3,
+      "when": {
+        "ownership": [
+          "Government"
+        ],
+        "nk48_level": [
+          "Level 1",
+          "Level 2"
+        ]
+      },
+      "basis": "Government hospital with NK-48 Level 1 or 2 (NK-48 level definition unverified; stabilisation candidate only)"
+    }
+  ],
+  "default": {
+    "tier": 4,
+    "basis": "No tier rule matched: unverified"
+  }
+}

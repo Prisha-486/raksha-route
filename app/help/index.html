@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#EEF3F8">
+<title>Raksha Route</title>
+<link rel="icon" type="image/svg+xml" href="./logo.svg">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="offline" class="offline" hidden></div>
+<header class="top">
+  <button class="back" id="back" hidden></button>
+  <a class="brand" href="./"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2.5 41.5 8.8v13.4c0 10.6-7 18.6-17.5 23.3C13.5 40.8 6.5 32.8 6.5 22.2V8.8z" fill="#0B5F58"/><rect x="20" y="11" width="8" height="24" rx="2.4" fill="#fff"/><rect x="12" y="19" width="24" height="8" rx="2.4" fill="#fff"/><circle cx="24" cy="23" r="3.3" fill="#0B5F58"/><circle cx="24" cy="23" r="1.3" fill="#fff"/></svg><span class="word"><b>Raksha</b> Route</span></a>
+  <div class="seg" role="group" aria-label="Language"><button data-l="en">English</button><button data-l="ta">தமிழ்</button></div>
+</header>
+
+<main id="home" class="home">
+  <section>
+    <h1 data-i="home_h1"></h1>
+    <p class="lead" data-i="home_p"></p>
+    <div class="stack">
+      <a class="call" href="tel:112"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span data-i="call"></span></a>
+      <button class="btn" id="find" data-i="find"></button>
+      <button class="linkbtn" id="distbtn" data-i="district"></button>
+      <select id="dist" hidden aria-label="District"></select>
+      <p class="note" id="status" role="status"></p>
+    </div>
+    <p class="note" data-i="trust"></p>
+  </section>
+  <div class="hero-map"><div id="overview"></div><p id="mapped"></p></div>
+</main>
+
+<main id="results" class="results" hidden>
+  <section id="panel"></section>
+  <section class="mapcol">
+    <div class="mapbox" id="map" role="img" aria-label="Offline map"></div>
+    <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button></div>
+    <p class="mapcap" data-i="mapcap"></p>
+  </section>
+</main>
+
+<div class="callbar" id="callbar" hidden>
+  <a class="call" href="tel:112"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span data-i="call"></span></a>
+</div>
+<section id="guide" class="guide" hidden>
+  <div class="gtop"><h2 id="gname"></h2><button class="back" id="gclose"></button></div>
+  <svg id="arrow" class="arrow" viewBox="-60 -60 120 120" aria-hidden="true"><circle r="56" fill="#fff" stroke="#CBD6E2" stroke-width="2"/><g id="arrowg"><path d="M0 -44 L24 22 L0 10 L-24 22Z" fill="#0B5F58"/></g></svg>
+  <p class="gdist"><strong id="gkm"></strong> <span id="gdir"></span></p>
+  <p class="note" id="gstatus" role="status"></p>
+  <div class="mapbox gmap" id="gmap"></div>
+  <p class="note" id="gnote"></p>
+</section>
+<footer data-i="foot"></footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
